@@ -7,7 +7,7 @@ go = "1.27.4"
 "go:golang.org/x/vuln/cmd/govulncheck" = "v1.10.0"
 golangci-lint = "2.15.0"
 lefthook = "2.3.1"
-node = "26.14.0"
+node = "26.15.0"
 oxfmt = "0.75.0"
 zizmor = "1.33.1"
 
