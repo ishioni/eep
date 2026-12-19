@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.4.2](https://github.com/ishioni/eep/compare/0.4.1...0.4.2) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **github-action:** update action googleapis/release-please-action (v5.0.2 → v5.0.3) ([#109](https://github.com/ishioni/eep/issues/109)) ([f33d7ac](https://github.com/ishioni/eep/commit/f33d7ac845f7a42a6fb1b1bee35555c3b8344e0a))
+* **github-action:** update action jdx/mise-action (v5.2.10 → v5.3.0) ([#91](https://github.com/ishioni/eep/issues/91)) ([ee3ecd8](https://github.com/ishioni/eep/commit/ee3ecd8985b9c84a4d4fa3b80cd3d476dc21c474))
+* **github-action:** update action jdx/mise-action (v5.3.0 → v5.4.0) ([#98](https://github.com/ishioni/eep/issues/98)) ([93f4491](https://github.com/ishioni/eep/commit/93f449145697ae7b2e018d3805c356972ca15c77))
+* **github-action:** update action jdx/mise-action (v5.6.0 → v5.6.1) ([#107](https://github.com/ishioni/eep/issues/107)) ([151c8c7](https://github.com/ishioni/eep/commit/151c8c7357d1e68e26747322bd23d4feac8a4c88))
+* **github-action:** update action jdx/mise-action (v5.6.1 → v5.6.2) ([#110](https://github.com/ishioni/eep/issues/110)) ([e8e2692](https://github.com/ishioni/eep/commit/e8e2692ec6e134f1a53b8548af0551106503c0db))
+* **github-action:** update github-actions ([#100](https://github.com/ishioni/eep/issues/100)) ([5c7b5a0](https://github.com/ishioni/eep/commit/5c7b5a07099be25b008cd5b940788c75aab8b785))
+* **github-action:** update github-actions ([#105](https://github.com/ishioni/eep/issues/105)) ([78b21c6](https://github.com/ishioni/eep/commit/78b21c6970213f07837f37a2496dc9ed77d0947a))
+* **github-action:** update github-actions ([#88](https://github.com/ishioni/eep/issues/88)) ([5ea95a8](https://github.com/ishioni/eep/commit/5ea95a8af37d9e85a706c70ef2999e159e5c6c07))
+* **github-action:** update github-actions ([#90](https://github.com/ishioni/eep/issues/90)) ([657c20d](https://github.com/ishioni/eep/commit/657c20dc185e3f938c7076d2d544be454e262a37))
+* **github-action:** update github-actions ([#95](https://github.com/ishioni/eep/issues/95)) ([e82277a](https://github.com/ishioni/eep/commit/e82277ad0cf4abc95731850833a717c9d54d18e4))
+* **mise:** update mise tools ([#104](https://github.com/ishioni/eep/issues/104)) ([e23b57b](https://github.com/ishioni/eep/commit/e23b57bfa62eaba9b9fe7a85c790dc65f831d751))
+* **mise:** update tool go (1.27.4 → 1.27.5) ([#102](https://github.com/ishioni/eep/issues/102)) ([6cd7451](https://github.com/ishioni/eep/commit/6cd745113afc782c6ea761c89974adbb442da3a5))
+* **mise:** update tool golangci-lint (2.15.0 → 2.16.0) ([#106](https://github.com/ishioni/eep/issues/106)) ([ae859c0](https://github.com/ishioni/eep/commit/ae859c0eea79fa9dd1d035613f1e8d3cb8cfa7ff))
+* **mise:** update tool lefthook (2.2.2 → 2.2.3) ([#94](https://github.com/ishioni/eep/issues/94)) ([0a58b46](https://github.com/ishioni/eep/commit/0a58b464d531db919f896be7aacfe5eabb76c7a5))
+* **mise:** update tool lefthook (2.2.3 → 2.2.4) ([#96](https://github.com/ishioni/eep/issues/96)) ([dda7406](https://github.com/ishioni/eep/commit/dda7406a81e4eaff180fb9d91b061e0fc70114c2))
+* **mise:** update tool lefthook (2.2.4 → 2.3.1) ([#101](https://github.com/ishioni/eep/issues/101)) ([8235bf4](https://github.com/ishioni/eep/commit/8235bf44f4932c98dadbd690be4f79d367219012))
+* **mise:** update tool lefthook (2.3.2 → 2.3.3) ([#108](https://github.com/ishioni/eep/issues/108)) ([eb3f006](https://github.com/ishioni/eep/commit/eb3f006c538f353ad0f884d5452f5e7d543696b6))
+* **mise:** update tool node (26.13.1 → v26.14.0) ([#99](https://github.com/ishioni/eep/issues/99)) ([8353b85](https://github.com/ishioni/eep/commit/8353b8555665cbe3a3cb341df8a2efebfae93cc3))
+* **mise:** update tool node (26.14.0 → v26.15.0) ([#103](https://github.com/ishioni/eep/issues/103)) ([db17d05](https://github.com/ishioni/eep/commit/db17d05ebfd30001fe96a2e8f784a4c96c793d25))
+* **mise:** update tool zizmor (1.32.0 → 1.33.0) ([#92](https://github.com/ishioni/eep/issues/92)) ([5f8e481](https://github.com/ishioni/eep/commit/5f8e481f36568dbcb55881035e70db46155b2ed1))
+* **mise:** update tool zizmor (1.33.0 → 1.33.1) ([#93](https://github.com/ishioni/eep/issues/93)) ([20fb640](https://github.com/ishioni/eep/commit/20fb640d2e913153d174b5bb9a4e915fb2807251))
+
 ## [0.4.1](https://github.com/ishioni/eep/compare/0.4.0...0.4.1) (2026-11-18)
 
 
