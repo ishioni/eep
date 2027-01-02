@@ -9,7 +9,7 @@ golangci-lint = "2.16.0"
 lefthook = "2.3.3"
 node = "26.15.1"
 oxfmt = "0.75.0"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 [tasks.build]
 description = "Build the release WASM module"
